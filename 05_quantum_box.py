@@ -7,7 +7,7 @@ num_points = 1000     # Smoothness of our grid
 x = np.linspace(0, box_width, num_points)
 
 # 2. Asks a value for what "n" should be
-n = int(input("What should n be? \n "))
+n = int(input("What should n be?: "))
           
 # 3. Solve the Schrödinger Equation for this specific level
 # This formula calculates the Wave Function (Psi)
@@ -40,4 +40,3 @@ plt.grid(True)
 
 plt.tight_layout()
 plt.show()
-# Code is made by @amnmk on GitHub

@@ -1,3 +1,5 @@
+import playground
+
 # Report Card Calculator
 print("Report Card Calculator")
 
@@ -11,6 +13,8 @@ english_score = float(input("English score: "))
 # Calculation and analysis section
 average = float((math_score + biology_score + chemistry_score + physic_score + english_score) / 5 )
 
+compliment = playground.compliment_determine(average, 100)
+print(compliment)
 # Ranking Grades
 if average == 100:
     print("Perfect score! A+")
@@ -29,4 +33,3 @@ elif average < 70 and average > 65 :
 elif average <= 65 :
     print("Your average is " + str(average))
     print("You Fail!(F)")
-# Code is made by @amnmk on GitHub
